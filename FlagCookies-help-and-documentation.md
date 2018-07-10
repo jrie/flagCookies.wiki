@@ -1,6 +1,6 @@
 ### FlagCookies help
 ***
-### NOTE: This help is work in progress and only contains basic usage at the moment.
+### NOTE: This help is work in progress and at the moment provides general usage information on how to use FlagCookies.
 ***
 #### General information
 
@@ -129,4 +129,7 @@ In case you want to know more about, how to set __'profile mode cookies'__ pleas
 
 ***
 #### The __'PREFERENCES' view__
-To be done.
+
+### FlagCookies __'PREFERENCES'__:
+#### __'Action log'__, __'profile cookies'__ and __'settings storage'__
+This section is work in progress and functions as a placeholder.
