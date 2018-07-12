@@ -140,11 +140,11 @@ The __'PREFERENCES' view__ is reachable at the very right bottom of FlagCookies.
 
 It contains three main areas:
 
-1) The __'Actions log' - where events and actions of FlagCookies are shown__
+1) The __'Actions log'__ - where events and actions of FlagCookies are shown
 
-2) The __'Domain settings' - where you can clear the current domain settings or manage __'profile cookies'__ for the current domain__
+2) The __'Domain settings'__ - where you can clear the current domain settings or manage __'profile cookies'__ for the current domain__
 
-3) The __'Add-on settings'__ - where you can enable or disable browser notifcations or clear all add-on settings
+3) The __'Add-on settings'__ - where you can enable or disable browser notifications or clear all add-on settings
 
 A description this areas follows along, but you can also receive more information if you hover over title of the area on the left.
 
@@ -176,6 +176,6 @@ The cookies are listed with the name and a __'dumpster icon'__. If you want to r
 
 The __'Add-on settings'__ allows to enable or disable browser __'notifications'__ of Flag Cookies and to remove all FlagCookies settings and domain settings from the browsers storage.
 
-__'Display notifications'__ if enabled, will show 'browser notifcations' when FlagCookies removes cookies while browsing. If it is 'checked', notifications will be shown while you browse.
+__'Display notifications'__ if enabled, will show __'browser notifications'__ when Flag Cookies removes cookies while browsing. If it's state is 'checked', notifications will be shown when cookies are being removed with amount, domain name and context name.
 
 In order to clear the FlagCookies settings, you need to click on the button __'Confirm clearing'__ and then hit __'DELETE ALL STORED SETTINGS'__.
