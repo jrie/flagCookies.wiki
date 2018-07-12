@@ -1,18 +1,19 @@
 ### FlagCookies help
 ***
-### NOTE: This help is work in progress and at the moment provides general usage information on how to use FlagCookies.
+#### NOTE: This help is work in progress and at the moment provides general usage information on how to use FlagCookies.
 ***
 #### General information
 
 FlagCookies does distinguish between http(s)://domain.com [domain] and http(s)://subdomain.domain.com [subdomain]. This means, every setting you apply to [domain] is *****not*** automatically applied to [subdomain] or in the opposite direction.
+
 In particular this affects __'PROFILE'__ mode, __'profile mode cookies'__ and the __'AUTO FLAG'__ mode. __'GLOBAL'__ mode instead is applied to all and every domain when active/turned on.
 Cookies are in general handled by FlagCookies on a website request, so if you load the webpage or while browsing it - it's applying your current cookie settings for the particular domain.
-At every time, you see at the top of the main window:
-1) The [domain] and or [subdomain] name FlagCookies detected and is active for.
-2) The active __'container group'__ or __'context name'__ FlagCookies operates on and in which context it's settings apply to and are stored in.
-Note:
-The __'container group'__ or __'context name'__ will be explained later.
 
+At every time, you see at the top of the main window:
+
+1) The [domain] and or [subdomain] name FlagCookies detected and is active for.
+
+2) The active __'container group'__ or __'context name'__ FlagCookies operates on and in which context it's settings apply to and are stored in.
 
 #### How it works
 
@@ -128,8 +129,53 @@ In case you want to know more about, how to set __'profile mode cookies'__ pleas
 
 
 ***
-#### The __'PREFERENCES' view__
-
 ### FlagCookies __'PREFERENCES'__:
 #### __'Action log'__, __'profile cookies'__ and __'settings storage'__
-This section is work in progress and functions as a placeholder.
+
+
+***
+### FlagCookies __'PREFERENCES'__
+
+The __'PREFERENCES' view__ is reachable at the very right bottom of FlagCookies.
+
+It contains three main areas:
+
+1) The __'Actions log' - where events and actions of FlagCookies are shown__
+
+2) The __'Domain settings' - where you can clear the current domain settings or manage __'profile cookies'__ for the current domain__
+
+3) The __'Add-on settings'__ - where you can enable or disable browser notifcations or clear all add-on settings
+
+A description this areas follows along, but you can also receive more information if you hover over title of the area on the left.
+
+
+***
+#### __'Actions log'__
+
+The __'Actions log'__ provides you with a list of events on what FlagCookies was doing, for example if cookies were removed and on which action.
+This could be 'Global flag deleted cookie 'name of cookie' on 'load' for domain 'http(s)://domain.net'
+
+There are also other events for cookies, like: __'Permitted'__ or deleted by __'auto flag'__ mode.
+
+In case you __'DELETE DOMAIN SETTINGS'__ or __'DELETE ALL STORED SETTINGS'__, you will also see a message inside the __'Actions log'__.
+
+
+***
+#### __'Domain settings'__
+
+The __'Domain settings'__ enables you to clear the current active domain cookie settings you are currently viewing and manage the __'LOGGED IN PROFILE' cookies__.
+
+In order to clear the domain settings, you need to click on the button __'Confirm clearing'__ and then hit __'DELETE DOMAIN SETTINGS'__.
+
+__'LOGGED IN PROFILE'__ is the place, where you can remove __'profile cookies'__, meaning cookies you are about to use if __'PROFILE' mode__ is enabled, at any time - even so they are currently not visible in the 'COOKIES' view.
+The cookies are listed with the name and a __'dumpster icon'__. If you want to remove the __'profile cookie'__, simply click on the 'dumpster icon' and it will be removed and its stated reverts to either __'Unhandled'__ or __'Auto flagged'__ in case __'GLOBAL' mode__ or __'AUTO FLAG' mode__ is enabled.
+
+
+***
+#### __'Add-on settings'__
+
+The __'Add-on settings'__ allows to enable or disable browser __'notifications'__ of Flag Cookies and to remove all FlagCookies settings and domain settings from the browsers storage.
+
+__'Display notifications'__ if enabled, will show 'browser notifcations' when FlagCookies removes cookies while browsing. If it is 'checked', notifications will be shown while you browse.
+
+In order to clear the FlagCookies settings, you need to click on the button __'Confirm clearing'__ and then hit __'DELETE ALL STORED SETTINGS'__.
