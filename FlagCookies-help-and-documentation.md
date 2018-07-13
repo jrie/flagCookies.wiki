@@ -1,12 +1,13 @@
 ### FlagCookies help
 ***
-#### NOTE: This help is work in progress and at the moment provides general usage information on how to use FlagCookies.
+#### NOTE: This help is work in progress.
 ***
 #### General information
 
 FlagCookies does distinguish between http(s)://domain.com [domain] and http(s)://subdomain.domain.com [subdomain]. This means, every setting you apply to [domain] is *****not*** automatically applied to [subdomain] or in the opposite direction.
 
 In particular this affects __'PROFILE'__ mode, __'profile mode cookies'__ and the __'AUTO FLAG'__ mode. __'GLOBAL'__ mode instead is applied to all and every domain when active/turned on.
+
 Cookies are in general handled by FlagCookies on a website request, so if you load the webpage or while browsing it - it's applying your current cookie settings for the particular domain.
 
 At every time, you see at the top of the main window:
@@ -14,6 +15,12 @@ At every time, you see at the top of the main window:
 1) The [domain] and or [subdomain] name FlagCookies detected and is active for.
 
 2) The active __'container group'__ or __'context name'__ FlagCookies operates on and in which context it's settings apply to and are stored in.
+
+The __'container group'__, if supported by your browser, tells FlagCookies in which context settings should be stored and how domains and domain cookies should be treated.
+For example, if there is a __'container group'__ called 'shopping' and one called 'banking'. FlagCookies then supports different settings for [domain] or [subdomain] in 'shopping' versus the exact same website(s) in 'banking'.
+
+**NOTE:** Not all browsers support this at the moment of writing. In case you are not using any 'container' related extension or add-on, this will not affect the way Flag Cookies is working and you can use it as is.
+
 
 #### How it works
 
@@ -142,7 +149,7 @@ It contains three main areas:
 
 1) The __'Actions log'__ - where events and actions of FlagCookies are shown
 
-2) The __'Domain settings'__ - where you can clear the current domain settings or manage __'profile cookies'__ for the current domain__
+2) The __'Domain settings'__ - where you can clear the current domain settings or manage __'profile cookies'__ for the current domain
 
 3) The __'Add-on settings'__ - where you can enable or disable browser notifications or clear all add-on settings
 
