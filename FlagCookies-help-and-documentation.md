@@ -1,4 +1,4 @@
-### FlagCookies help
+### FlagCookies help and documentation
 ***
 #### NOTE: This help is work in progress.
 ***
