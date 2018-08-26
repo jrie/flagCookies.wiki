@@ -2,6 +2,10 @@
 ***
 #### NOTE: This help is work in progress.
 ***
+
+### Screenshot
+![Flag Cookies main user interface](https://www.picflash.org/img/2018/08/25/ybej6vhug3o5vp5.png "Flag Cookies main interface")
+
 #### General information
 
 FlagCookies does distinguish between http(s)://domain.com [domain] and http(s)://subdomain.domain.com [subdomain]. This means, every setting you apply to [domain] is *****not*** automatically applied to [subdomain] or in the opposite direction.
