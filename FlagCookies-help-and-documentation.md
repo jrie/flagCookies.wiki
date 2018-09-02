@@ -129,9 +129,9 @@ Please note: Third party cookies, which are cross-loaded from this website or do
 #### __'PROFILE'__ mode
 
 __'PROFILE'__ mode itself has two key functionalities:
-Firstly, if you enable __'profile mode cookies'__, __'PROFILE' mode__ will protect those cookies from removal by __'Flagged'__ state, __'GLOBAL'__ and __'AUTO FLAG'__ modes.
+Firstly, if you enable __'profile mode cookies'__, __'PROFILE' mode__ will protect those cookies from removal by __'Flagged'__ state, __'GLOBAL'__ and __'AUTO FLAG'__ modes - if set as 'key cookies'.
 
-Secondly, if no __'profile mode cookies'__ are set for that domain, all domain cookies will be protected from removal by the other 'operating modes'. This allows you to quickly __'protect' domain cookies__, without then need to set any __'PROFILE'__ mode cookies.
+Secondly, if no __'profile mode cookies'__ are set for that domain, all domain cookies will be protected from removal by the other 'operating modes'. This allows you to quickly __'protect' domain cookies__, without then need to set any __'PROFILE'__ mode cookies. If this mode is used, cookies can still be __'flagged'__ for removal.
 
 'Profile mode' will allow you to be logged in into a service or website if configured accordingly, but also allowing __'GLOBAL'__ or __'AUTO FLAG'__ to remove cookies, which are undesired or simply not required to use the website.
 __'PROFILE'__ mode can be enabled at the very top of the main window, by clicking on __'PROFILE'__.
