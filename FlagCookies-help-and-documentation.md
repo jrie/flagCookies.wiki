@@ -54,7 +54,7 @@ Don't be confused what all this means, it will be clear once the __'COOKIES'__ v
 #### The __'COOKIES'__ button and view
 
 If cookies are detected (this might need a webpage reload in some cases) FlagCookies will list all detected domain cookies the main cookie view.
-Thats the default view which opens, when you open FlagCookies using the toolbar icon. But you can reach it any time, at the very top of the window by clicking on the __'COOKIES'__ button, like the __'HELP'__ and __'FLAGGED'__ and __'PERMITTED'__ views.
+That is the default view which opens, when you open FlagCookies using the toolbar icon. But you can reach it any time, at the very top of the window by clicking on the __'COOKIES'__ button, like the __'HELP'__ and __'FLAGGED'__ and __'PERMITTED'__ views.
 
 What you see in the main view, from left to right:
 You see the __'cookie flag switch'__ for the cookie.
@@ -74,16 +74,16 @@ __'Permitted'__ simply tells FlagCookies, allow this cookie for this domain. Thi
 
 Following up, the __'key icon'__:
 The __'key icon'__ enables you to configure __'profile mode cookies'__.
-If you click on it, the button color changes and displays that the cookie is set as profile cookie. This tells FlagCookies to 'protect' this cookie from beeing deleted by __'GLOBAL'__ or __'AUTO FLAG'__ mode.
+If you click on it, the button color changes and displays that the cookie is set as profile cookie. This tells FlagCookies to 'protect' this cookie from being deleted by __'GLOBAL'__ or __'AUTO FLAG'__ mode.
 This is basically the key if you want to have random cookies removed, but keeping the cookies which are required to use a website or while having an account in a service.
 But it's to remember when setting 'profile mode cookies' - __'PROFILE'__, at the very top of the the window, has to be enabled in order to apply this 'protection' to the cookies.
 
 You might wonder why __'PROFILE'__ has to be enabled, simply put:
-You can direclty control if you want to allow a __'profile mode cookie'__ by enabling __'PROFILE'__ mode. If you are not logged into an account or service anymore, you can deactivate 'PROFILE' so cookies can be removed by __'GLOBAL'__ or __'AUTO FLAG'__ mode.
+You can directly control if you want to allow a __'profile mode cookie'__ by enabling __'PROFILE'__ mode. If you are not logged into an account or service anymore, you can deactivate 'PROFILE' so cookies can be removed by __'GLOBAL'__ or __'AUTO FLAG'__ mode.
 
-If you change your mind and you want to remove the __'profile mode cookie'__, you can do so using the __'COOKIES'__ view, if the cookie is currently active or by visitng the __'PREFERENCES'__ and click the __'dumpster' icon__ for the particular cookie in the area __'LOGGED IN PROFILE'__ at any time.
+If you change your mind and you want to remove the __'profile mode cookie'__, you can do so using the __'COOKIES'__ view, if the cookie is currently active or by visiting the __'PREFERENCES'__ and click the __'dumpster' icon__ for the particular cookie in the area __'LOGGED IN PROFILE'__ at any time.
 
-With __'flag swtich'__ and the __'key icon'__ for __'profile mode cookies'__, you can control the basics, of what FlagCookies is capable of doing.
+With __'flag switch'__ and the __'key icon'__ for __'profile mode cookies'__, you can control the basics, of what FlagCookies is capable of doing.
 
 Please note:
 You can get more information about the present cookie flag, if you hover over the __'cookie flag'__ switch/button and even more information if you hover the mouse over the __'Flag legend'__ and the corresponding icon/name __'Unhandled'__, __'Flagged'__ and __'Permitted'__, __'Auto flagged'__ at the very bottom of FlagCookies main window at any time.
@@ -101,10 +101,11 @@ In any  case, if you think you cannot undo a custom setting, you can go to __'PR
 ***
 #### The __'FLAGGED'__ and __'PERMITTED'__ buttons and views
 
-Those views are almost indentical to each other.
+Those views are almost identical to each other.
 Both views are by default empty, but if you __'Flagged'__ a cookie, it's displayed in the __'FLAGGED'__ view and if you __'Permitted'__ a cookie, it's shown in the __'PERMITTED'__ view.
 They show a button and the cookie name and value.
 If you click the button, the cookie state becomes removed and resets, meaning: If it's state is __'Flagged'__, it turns to __'Unhandled'__ or in case __'GLOBAL'__ or __'ATUO FLAG'__ is enabled, the cookies state is set to __'Auto flagged'__, the same goes for the __'PERMITTED'__ view and __'permitted'__ cookies which turn either to __'Unhandled'__ or __'Auto flagged'__.
+
 It's a shorthand, if a website does set a lot of cookies and many custom settings are applied to.
 
 
@@ -113,16 +114,18 @@ It's a shorthand, if a website does set a lot of cookies and many custom setting
 #### __'GLOBAL'__ mode
 
 __'GLOBAL'__ mode works on all domains and is, most likely, the most often used __'protection'__ mode against tracking by cookies in general as it flags every cookie by default, for every domain encountered.
-For example, when surfing the web and you dont know if a website might use tracking cookies or any other third party website beeing loaded, having __'Global'__ activated will automatically remove every cookie FlagCookies detects, if the cookie is not explicity __'Permitted'__, set as __'profile  mode cookie'__ or the domain has activated __'PROFILE'__ mode without any profile mode cookies.
+For example, when surfing the web and you don't know if a website might use tracking cookies or any other third party website being loaded, having __'Global'__ activated will automatically remove every cookie FlagCookies detects, if the cookie is not explicitly __'Permitted'__, set as __'profile  mode cookie'__ or the domain has activated __'PROFILE'__ mode without any profile mode cookies.
+
 You can activate or deactivate it at any time, using the button __'GLOBAL'__ button at the very top of the main window.
 
 
 ***
 #### __'AUTO FLAG'__ mode
 
-__'AUTO FLAG'__ mode is very similiar to __'GLOBAL'__ mode. The main difference is, its only working on the particular domain.
+__'AUTO FLAG'__ mode is very similar to __'GLOBAL'__ mode. The main difference is, its only working on the particular domain.
 Basically it will remove all discovered cookies for http(s)://domain.com ***or*** http(s)://subdomain.domain.com - only, not other domains like __'GLOBAL'__ mode does.
-Please note: Third party cookies, which are cross-loaded from this website or domain, are still removed by this mode.
+
+Please note: Third party cookies, which are cross-loaded from this website or domain, are **not** removed by this mode.
 
 
 ***
