@@ -1,6 +1,6 @@
 ### FlagCookies help and documentation
 ***
-#### NOTE: This help is work in progress.
+### This help is work in progress.
 ***
 
 ### Screenshot
@@ -125,7 +125,7 @@ You can activate or deactivate it at any time, using the button __'GLOBAL'__ but
 __'AUTO FLAG'__ mode is very similar to __'GLOBAL'__ mode. The main difference is, its only working on the particular domain.
 Basically it will remove all discovered cookies for http(s)://domain.com ***or*** http(s)://subdomain.domain.com - only, not other domains like __'GLOBAL'__ mode does.
 
-Please note: Third party cookies, which are cross-loaded from this website or domain, are **not** removed by this mode.
+Please note: Third party cookies, which are cross-loaded from this website or domain, are removed by this mode.
 
 
 ***
